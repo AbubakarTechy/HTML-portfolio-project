@@ -13,3 +13,9 @@ A practical maintenance checklist for the portfolio project.
 - Add concise case studies for selected projects.
 - Keep skills and project descriptions current.
 - Optimize images and avoid unnecessary layout shifts.
+
+
+## Review update — 2026-12-10
+- [ ] Open every project link and confirm it points to the intended live repository or demo.
+- [ ] Keep the introduction, skills, and featured work consistent with the current experience.
+- [ ] Check that the contact section is usable on touch screens and by keyboard.
