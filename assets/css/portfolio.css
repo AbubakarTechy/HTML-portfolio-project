@@ -28,3 +28,12 @@ footer { color: var(--color-muted); padding-block: 1rem 2rem; }
 @media (min-width: 48rem) { body { padding-inline: 2rem; } header { margin-top: 3rem; } }
 @media (max-width: 600px) { body { padding: 1rem; } header { padding: 1.25rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+
+/* Shared layout for supporting portfolio pages */
+body > main { max-width: 52rem; margin-inline: auto; }
+article, main > section { margin-block: 1.5rem; padding: 1.25rem; border: 1px solid #e2e8f0; border-radius: .75rem; background: #fff; }
+article h2, main > section h2 { margin-top: 0; }
+li + li { margin-top: .35rem; }
+main a { font-weight: 600; }
+@media (max-width: 36rem) { body { padding: 1rem; } article, main > section { padding: 1rem; } }
