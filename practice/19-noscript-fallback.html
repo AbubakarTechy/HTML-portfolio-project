@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>No Script Fallback</title></head>
+<body><main><h1>Progressive enhancement</h1><p>This page keeps its main content readable without JavaScript.</p><noscript><p>JavaScript is disabled. Interactive enhancements are unavailable.</p></noscript><button type="button" id="hello">Test interaction</button><p id="message" aria-live="polite"></p></main>
+<script>document.querySelector("#hello").addEventListener("click",()=>{document.querySelector("#message").textContent="JavaScript is working!";});</script></body></html>
