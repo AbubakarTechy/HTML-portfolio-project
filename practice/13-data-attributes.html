@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Data Attributes</title></head>
+<body><main><h1>HTML data attributes</h1><button type="button" data-course="HTML" data-level="beginner">Show course info</button><p id="output" aria-live="polite">Choose the button to see its data.</p></main>
+<script>const button=document.querySelector("button");button.addEventListener("click",()=>{document.querySelector("#output").textContent=button.dataset.course+" is a "+button.dataset.level+" course.";});</script></body></html>
