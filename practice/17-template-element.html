@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Template Element</title></head>
+<body><main><h1>Reusable HTML template</h1><ul id="items"></ul></main><template id="item-template"><li class="item"></li></template>
+<script>const template=document.querySelector("#item-template");const list=document.querySelector("#items");["Semantic HTML","Accessible forms","Responsive images"].forEach(label=>{const item=template.content.cloneNode(true);item.querySelector("li").textContent=label;list.append(item);});</script></body></html>
