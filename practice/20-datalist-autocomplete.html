@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Datalist Autocomplete</title></head>
+<body>
+  <main>
+    <h1>Choose a development skill</h1>
+    <form>
+      <label for="skill">Skill</label>
+      <input id="skill" name="skill" list="skills" placeholder="Start typing..." autocomplete="off">
+      <datalist id="skills"><option value="HTML"><option value="CSS"><option value="JavaScript"><option value="React"><option value="Node.js"></datalist>
+      <button type="submit">Save choice</button>
+    </form>
+  </main>
+</body>
+</html>
