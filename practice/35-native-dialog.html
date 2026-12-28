@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Dialog</title></head>
+<body>
+  <main>
+    <h1>Native Dialog Example</h1>
+    <button id="open-dialog" type="button">Show details</button>
+    <dialog id="details">
+      <h2>More information</h2>
+      <p>This dialog uses the browser's native dialog element.</p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+  </main>
+  <script>
+    const dialog = document.querySelector("#details");
+    document.querySelector("#open-dialog").addEventListener("click", () => dialog.showModal());
+  </script>
+</body>
+</html>
