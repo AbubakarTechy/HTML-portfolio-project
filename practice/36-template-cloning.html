@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Template Cloning</title></head>
+<body>
+  <main>
+    <h1>Task List</h1>
+    <ul id="tasks"></ul>
+    <template id="task-template"><li class="task"></li></template>
+    <button id="add-task" type="button">Add sample task</button>
+  </main>
+  <script>
+    const template = document.querySelector("#task-template");
+    const list = document.querySelector("#tasks");
+    document.querySelector("#add-task").addEventListener("click", () => {
+      const item = template.content.cloneNode(true);
+      item.querySelector(".task").textContent = "Review semantic HTML";
+      list.append(item);
+    });
+  </script>
+</body>
+</html>
