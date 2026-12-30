@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Accessible Dialog</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:2rem}dialog{max-width:28rem;border:0;border-radius:12px;padding:1.5rem;box-shadow:0 8px 30px #0004}dialog::backdrop{background:#10182899}button{padding:.6rem 1rem;cursor:pointer}</style></head>
+<body><main><h1>Native Dialog Demo</h1><p>Use the button to open a native modal dialog.</p><button id="open" type="button">Open dialog</button><dialog id="info" aria-labelledby="dialog-title"><h2 id="dialog-title">Hello!</h2><p>This dialog supports Escape to close and keeps interaction modal.</p><form method="dialog"><button>Close</button></form></dialog></main>
+<script>const dialog=document.querySelector("#info");document.querySelector("#open").addEventListener("click",()=>dialog.showModal());</script></body></html>
