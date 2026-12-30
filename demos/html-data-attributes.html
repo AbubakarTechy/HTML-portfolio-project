@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HTML Data Attributes</title><style>body{font:16px/1.5 system-ui,sans-serif;margin:2rem}.product{padding:1rem;border:1px solid #ccd5e2;border-radius:10px;max-width:24rem}button{padding:.6rem 1rem}</style></head>
+<body><main><h1>Data Attributes</h1><article class="product" data-product-id="sku-104" data-category="books"><h2>Web Development Guide</h2><p>Sample product card with custom data attributes.</p><button id="inspect" type="button">Show product data</button><output id="result" aria-live="polite"></output></article></main>
+<script>const card=document.querySelector(".product");document.querySelector("#inspect").addEventListener("click",()=>{document.querySelector("#result").textContent="ID: "+card.dataset.productId+" | Category: "+card.dataset.category;});</script></body></html>
