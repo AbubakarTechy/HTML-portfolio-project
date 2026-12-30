@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HTML Template Element</title><style>body{font:16px/1.5 system-ui,sans-serif;margin:2rem}.item{padding:1rem;margin:.75rem 0;background:#eef3f9;border-radius:8px}</style></head>
+<body><main><h1>HTML Template Element</h1><p>Click the button to clone reusable markup from a template.</p><button id="add" type="button">Add item</button><section id="items" aria-label="Generated items"></section></main>
+<template id="item-template"><article class="item"><h2>Reusable card</h2><p>This content was cloned from the template.</p></article></template>
+<script>const template=document.querySelector("#item-template");document.querySelector("#add").addEventListener("click",()=>{document.querySelector("#items").append(template.content.cloneNode(true));});</script></body></html>
