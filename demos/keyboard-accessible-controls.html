@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Keyboard Accessible Controls</title><style>body{font:16px/1.5 system-ui,sans-serif;margin:2rem}button,a{font:inherit;padding:.65rem 1rem} :focus-visible{outline:3px solid #b45309;outline-offset:3px}</style></head>
+<body><main><h1>Keyboard Accessibility</h1><p>Use Tab and Shift+Tab to move between these controls. Press Enter or Space to activate the button.</p><p><a href="#more">Read the next section</a></p><button type="button" id="action">Activate</button><p id="status" role="status">Waiting for activation.</p><section id="more"><h2>More information</h2><p>Visible focus indicators help keyboard users understand where they are.</p></section></main><script>document.querySelector("#action").addEventListener("click",()=>{document.querySelector("#status").textContent="Button activated.";});</script></body></html>
