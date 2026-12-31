@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Schedule a Session</title></head>
+<body>
+  <main>
+    <h1>Schedule a study session</h1>
+    <form action="#">
+      <p><label for="session-date">Date</label><br><input id="session-date" name="date" type="date" required></p>
+      <p><label for="session-time">Start time</label><br><input id="session-time" name="time" type="time" min="08:00" max="20:00" required></p>
+      <p><label for="duration">Duration</label><br><select id="duration" name="duration"><option value="30">30 minutes</option><option value="60">1 hour</option><option value="90">90 minutes</option></select></p>
+      <button type="submit">Save session</button>
+    </form>
+  </main>
+</body>
+</html>
